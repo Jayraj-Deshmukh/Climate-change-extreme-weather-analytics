@@ -11,8 +11,8 @@
 - **Domain:** Big Data Analytics, Environmental Science, Time-Series Analysis, and Machine Learning
 - **Student Investigators:**
   1. **Darshan Uday Amane** (PRN 23UAD001)
-  2. **Shravan Kishor Shinde** (PRN 23UAD065)
-  3. **Jayraj Jagdish Deshmukh** (PRN 23UAD014)
+  2. **Jayraj Jagdish Deshmukh** (PRN 23UAD014)
+  3. **Shravan Kishor Shinde** (PRN 23UAD065)
 - **Project Guide:** Prof. P. N. Koshti
 - **Department:** Artificial Intelligence and Data Science (AIDS)
 - **Institute:** DKTE Society's Textile & Engineering Institute, Shivaji University
