@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated data and model artifacts (regenerate with the pipeline)
+data/processed/**
+!data/processed/.gitkeep
+data/outputs/**
+!data/outputs/.gitkeep
+
+# Spark / Java
+metastore_db/
+derby.log
+spark-warehouse/
+*.spark/
+.checkpoint/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
